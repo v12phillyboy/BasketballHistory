@@ -1,0 +1,59 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Home | Basketball Through Time{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <p class="hero-label">THE HISTORY OF BASKETBALL</p>
+
+    <h1>Basketball<br>Through Time.</h1>
+
+    <p class="hero-subtitle">
+        An interactive journey through the evolution of basketball, from its humble beginnings to the global phenomenon it is today.
+    </p>
+
+    <p class="hero-description">
+        Explore the timeline of basketball history, share your personal memories, and discover how this beloved sport has transformed over the years.
+    </p>
+
+    <a href="{% url 'timeline' %}" class="button">
+        Explore the Timeline →
+    </a>
+
+</section>
+
+<section class="intro">
+
+    <h2>More Than Just a Game</h2>
+
+    <p>
+        Basketball has evolved through generations. What began as an
+        indoor activity created by James Naismith became a sport played
+        and celebrated around the world.
+    </p>
+
+</section>
+
+<section class="home-highlights">
+
+    <div class="highlight">
+        <h3>1891</h3>
+        <p>The invention of basketball</p>
+    </div>
+
+    <div class="highlight">
+        <h3>1936</h3>
+        <p>Basketball joins the Olympics</p>
+    </div>
+
+    <div class="highlight">
+        <h3>Today</h3>
+        <p>A global sporting phenomenon</p>
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,32 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Delete Memory | Basketball Through Time{% endblock %}
+
+{% block content %}
+
+<section class="timeline-header">
+    <h1>Delete Memory</h1>
+    <p>Are you sure you want to delete this memory?</p>
+</section>
+
+<div class="timeline-card">
+
+    <h2>{{ memory.title }}</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <button type="submit" class="button">
+            Yes, Delete Memory
+        </button>
+
+        <a href="{% url 'memory_detail' memory.id %}" class="button">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,72 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Timeline | Basketball Through Time{% endblock %}
+
+{% block content %}
+
+<section class="timeline-header">
+    <p class="hero-label">FROM 1891 TO TODAY</p>
+    <h1>Basketball History</h1>
+    <p>Explore the moments that changed the game forever.</p>
+</section>
+
+<div class="timeline">
+
+    {% for event in events %}
+
+    <article class="timeline-card">
+
+        <h2>{{ event.year }}</h2>
+
+        <h3>{{ event.title }}</h3>
+
+        <p>{{ event.description }}</p>
+
+        <span class="era-label">{{ event.era }}</span>
+
+        {% if event.year == "1891" %}
+            <img src="{% static 'images/naismith_new.jpg' %}" alt="James Naismith and early basketball">
+
+        {% elif event.year == "1936" %}
+            <img src="{% static 'images/1936.jpg' %}" alt="Basketball at the 1936 Olympics">
+
+        {% elif event.year == "1946" %}
+            <img src="{% static 'images/BAA.jpg' %}" alt="The Basketball Association of America begins">
+
+        {% elif event.year == "1949" %}
+            <img src="{% static 'images/nba.jpg' %}" alt="The NBA is formed from the merger of the BAA and NBL">
+
+        {% elif event.year == "1979" %}
+            <img src="{% static 'images/3_point_line.jpg' %}" alt="The 3-point line is introduced in the NBA">
+
+        {% elif event.year == "1996" %}
+            <img src="{% static 'images/WNBA.jpg' %}" alt="The Women's National Basketball Association">
+
+        {% elif event.year == "2000s-present day" %}
+            <img src="{% static 'images/modern_basketball.jpg' %}" alt="Modern basketball with global stars and international influence">
+
+        {% elif event.image_url %}
+            <img src="{{ event.image_url }}" alt="{{ event.title }}">
+
+        
+
+       
+
+
+    {% endif %}
+    
+    </article>
+
+    
+
+    {% empty %}
+
+    <p>No historical events have been added yet.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

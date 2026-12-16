@@ -1,0 +1,27 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Create Account | Basketball Through Time{% endblock %}
+
+{% block content %}
+
+<section class="timeline-header">
+    <h1>Create Your Account</h1>
+    <p>Join the Basketball Memories community!</p>
+</section>
+
+<div class="timeline-card">
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="button">
+            Register
+        </button>
+    </form>
+
+</div>
+
+{% endblock %}

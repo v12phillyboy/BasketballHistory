@@ -1,0 +1,29 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Add a Memory | Basketball Through Time{% endblock %}
+
+{% block content %}
+
+<section class="timeline-header">
+    <p class="hero-label">SHARE YOUR STORY</p>
+    <h1>Add Your Basketball Memory</h1>
+    <p>Tell us about a moment in basketball that matters to you.</p>
+</section>
+
+<div class="timeline-card">
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" class="button">
+            Share Memory
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,35 @@
+
+{% extends 'base.html' %}
+
+{% block title %}{{ memory.title }} | Basketball Memories{% endblock %}
+
+{% block content %}
+
+<section class="timeline-card">
+
+    <h1>{{ memory.title }}</h1>
+
+    <p>Shared by: {{ memory.contributor }}</p>
+
+    <p>{{ memory.story }}</p>
+
+    {% if user.is_authenticated and memory.owner == user %}
+
+    <a href="{% url 'edit_memory' memory.id %}" class="button">
+        Edit Memory
+    </a>
+
+    <a href="{% url 'delete_memory' memory.id %}" class="button">
+        Delete Memory
+    </a>
+{% endif %}
+
+    {% if memory.image_url %}
+        <img src="{{ memory.image_url }}" alt="{{ memory.title }}">
+    {% endif %}
+
+    <a href="{% url 'memory' %}" class="button">Back to Memories</a>
+
+</section>
+
+{% endblock %}

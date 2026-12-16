@@ -1,0 +1,40 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Basketball Memories | Basketball Through Time{% endblock %}
+
+{% block content %}
+
+<section class="timeline-header">
+    <p class="hero-label">BASKETBALL STORIES</p>
+    <h1>Basketball Memories</h1>
+    <p>Explore moments and experiences connected to the game.</p>
+</section>
+
+<div class="memory-gallery">
+
+    {% for memory in memories %}
+
+    <article class="memory-card">
+
+        <h2>{{ memory.title }}</h2>
+
+        <p>Shared by: {{ memory.contributor }}</p>
+
+        <p>{{ memory.story }}</p>
+
+        <a href="{% url 'memory_detail' memory.id %}" class="button">
+            Read More
+        </a>
+
+    </article>
+
+    {% empty %}
+
+    <p>No memories have been added yet.</p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
