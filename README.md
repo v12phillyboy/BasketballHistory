@@ -1,9 +1,9 @@
 # Basketball Through Time 🏀
 
 ## About the Project
-Basketball Through Time is a website that explores the history and evolution of basketball, from its creation in 1891 to the modern game.
+Basketball Through Time is a website that examines the orgin and history of basketball from its debut to all the way how it plays modernly. Remaining as one of the most dominating sports to this day.
 
-The website also allows users to share their own basketball memories and experiences.
+The website also lets users discuss their memories while playing basketball with their friends and personal experiences
 
 ## Features
 - **Homepage:** Introduction to the history of basketball.
@@ -25,7 +25,7 @@ The website also allows users to share their own basketball memories and experie
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/myusername/BasketballHistory.git
+   git clone https://github.com/v12phillyboy/BasketballHistory.git
    ```
 
 2. Open the project folder:
@@ -52,4 +52,4 @@ The website also allows users to share their own basketball memories and experie
    `http://127.0.0.1:8000/`
 
 ## Purpose
-This project was created to demonstrate web development skills using Django, including database models, user authentication, and CRUD functionality.
+The purpose of the project to show case web development skills using Django, databses, html, css, python and CRUD.
