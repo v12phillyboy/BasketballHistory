@@ -47,6 +47,7 @@ The website also lets users discuss their memories while playing basketball with
 
    ```text
    SECRET_KEY=your-own-secret-key
+
 5. Run database migrations:
    ```bash
    python3 manage.py migrate
