@@ -34,24 +34,28 @@ The website also lets users discuss their memories while playing basketball with
    ```
 
 
-```markdown
+
 3. Install the required packages:
    ```bash
    python3 -m pip install django python-dotenv
 
 
 
-4. Create a `.env` file in the main project folder (the same folder as `manage.py`).
+4. Create a `.env` file in the main project folder 
 
    Add your own Django secret key to the file:
 
    ```text
    SECRET_KEY=your-own-secret-key
 
+
+
 5. Run database migrations:
    ```bash
    python3 manage.py migrate
    ```
+
+
 
 6. Start the development server:
    ```bash
